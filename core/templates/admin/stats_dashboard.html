@@ -1,0 +1,14 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+  <h1>Hawkins Stats Dashboard</h1>
+
+  <div style="margin: 20px 0;">
+    <h2>CaseFiles by Season</h2>
+    <img src="data:image/png;base64,{{ chart_season }}" style="max-width: 900px; width: 100%;" />
+  </div>
+
+  <div style="margin: 20px 0;">
+    <h2>CaseFiles by Threat Level</h2>
+    <img src="data:image/png;base64,{{ chart_threat }}" style="max-width: 900px; width: 100%;" />
+  </div>
+{% endblock %}
