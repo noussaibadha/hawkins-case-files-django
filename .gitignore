@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+frontend/node_modules/
+# (optionnel) si tu ne veux pas push le build:
+# frontend/dist/
+
+.DS_Store

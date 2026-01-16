@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  oracle:
+    image: gvenzl/oracle-free:latest
+    container_name: oracle-db
+    ports:
+      - "1521:1521"
+    environment:
+      ORACLE_PASSWORD: "Admin1234!"
+      APP_USER: "hawkins"
+      APP_USER_PASSWORD: "hawkins123"
+    volumes:
+      - oracle-data:/opt/oracle/oradata
+
+volumes:
+  oracle-data:
